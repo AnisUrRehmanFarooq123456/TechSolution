@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f6f8f7;
+  color: #111;
+}
+
+.services-hero {
+  text-align: center;
+  padding: 110px 8% 70px;
+  background: linear-gradient(135deg, #012d14, #04391b, #065022);
+  color: white;
+}
+
+.services-hero .small {
+  color: #8dff52;
+  letter-spacing: 2px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.services-hero h1 {
+  font-size: 44px;
+  margin-top: 10px;
+  font-weight: 800;
+}
+
+.services-hero .desc {
+  max-width: 700px;
+  margin: 20px auto 0;
+  opacity: 0.85;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.cta-btn {
+  margin-top: 25px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #8dff52;
+  color: black;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.services-section {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.services-section.alt {
+  background: #eef3ef;
+}
+
+.services-section h2 {
+  font-size: 32px;
+  margin-bottom: 45px;
+  font-weight: 800;
+  color: #0b2e16;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 35px 25px;
+  border-radius: 20px;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+  border-color: #8dff52;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.15),
+    0 0 20px rgba(141, 255, 82, 0.25);
+}
+
+.service-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+  font-size: 52px;
+  color: #8dff52;
+}
+
+.service-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.service-card p {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  font-size: 14.5px;
+}
+
+.service-card button {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  cursor: pointer;
+  padding: 12px 26px;
+  border-radius: 8px;
+  background: #064d1f;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.service-card button::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -120%;
+  width: 60px;
+  height: 220%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: rotate(25deg);
+  transition: 0.7s ease;
+}
+
+.service-card button:hover::before {
+  left: 130%;
+}
+
+.service-card button:hover {
+  background: #052f14;
+  transform: scale(1.03);
+}
+
+@media (max-width: 992px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-hero h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-hero {
+    padding: 90px 6% 60px;
+  }
+
+  .services-hero h1 {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,153 @@
+.aboutPage {
+  font-family: "Inter", sans-serif;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.aboutHero {
+  position: relative;
+  height: 85vh;
+  background: url("https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1400&q=80")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.65),
+    rgba(22, 163, 74, 0.6)
+  );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  color: white;
+}
+
+.heroContent h1 {
+  font-size: 54px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.heroContent p {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.heroBtn {
+  background: #22c55e;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.heroBtn:hover {
+  background: #16a34a;
+  transform: translateY(-2px);
+}
+
+.featuresSection {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.featuresSection h2 {
+  font-size: 34px;
+  color: #16a34a;
+  margin-bottom: 45px;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.featureCard {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 26px;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-7px);
+  border-color: #22c55e;
+  box-shadow: 0 12px 28px rgba(34, 197, 94, 0.15);
+}
+
+.featureCard h3 {
+  color: #16a34a;
+  margin-bottom: 10px;
+}
+
+.missionSection {
+  background: #f0fdf4;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.missionBox {
+  max-width: 750px;
+  margin: auto;
+}
+
+.missionBox h2 {
+  font-size: 32px;
+  color: #15803d;
+  margin-bottom: 12px;
+}
+
+.missionBox p {
+  font-size: 17px;
+  color: #334155;
+}
+
+.ctaSection {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.ctaSection h2 {
+  font-size: 32px;
+  color: #16a34a;
+  margin-bottom: 10px;
+}
+
+.ctaSection p {
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.ctaBtn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.ctaBtn:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
